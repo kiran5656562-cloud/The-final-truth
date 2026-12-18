@@ -1,0 +1,6 @@
+{
+  "name": "BoardPilot",
+  "description": "On-device automatic chess screen recognizer, Stockfish UCI engine bridge, and accessibility move executor for built-in computer opponents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

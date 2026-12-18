@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">BoardPilot</string>
+    <string name="accessibility_service_label">BoardPilot Move Executor</string>
+    <string name="accessibility_service_description">Detects whether Chess.com or Checkmate! is open and performs user-authorized taps on built-in computer boards and private test boards. Never operates without explicit Start and stops immediately when Emergency STOP is pressed.</string>
+    <string name="notification_channel_name">BoardPilot Automation</string>
+    <string name="notification_channel_description">Persistent status indicator while screen capture or automatic play is active.</string>
+    <string name="notification_title_active">BoardPilot Active</string>
+    <string name="notification_title_paused">BoardPilot Paused</string>
+    <string name="notification_title_capturing">Screen Capture Ready</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_resume">Resume</string>
+    <string name="notification_action_stop">STOP</string>
+    <string name="cd_board_preview">Recognized chessboard preview</string>
+    <string name="cd_calibration_image">Calibration screenshot with detected board grid overlay</string>
+    <string name="cd_emergency_stop">Emergency stop all automation and capture</string>
+    <string name="cd_start_automation">Start automatic play</string>
+    <string name="cd_pause_automation">Pause automatic play</string>
+    <string name="cd_resume_automation">Resume automatic play</string>
+</resources>
