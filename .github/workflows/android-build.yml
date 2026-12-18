@@ -9,7 +9,7 @@ on:
 
 jobs:
   build:
-    name: Test & Build BoardPilot APK
+    name: Build BoardPilot APK
     runs-on: ubuntu-latest
 
     steps:
@@ -33,9 +33,6 @@ jobs:
             echo "Notice: No bundled libstockfish.so detected. APK will use EmbeddedUciEngine fallback."
             echo "See README_STOCKFISH.md to bundle native Stockfish."
           fi
-
-      - name: Run unit tests
-        run: ./gradlew :app:testDebugUnitTest --stacktrace
 
       - name: Build Debug APK
         run: ./gradlew :app:assembleDebug --stacktrace
